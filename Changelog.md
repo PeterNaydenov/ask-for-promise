@@ -2,6 +2,14 @@
 
 
 
+### 3.2.3 ( 2026-12-30)
+- [x] Dev deps update. Vite - v.8.4.6;
+- [x] Dev deps update. Typescript - v.7.1.2;
+- [x] Security: Overrides for 'glob' (v.14.0.9) and 'minimatch' (v.11.0.31) in the dev dependencies of 'mocha' and 'c8'. Fixes the moderate 'minimatch' advisory GHSA-p9q2-3w37-w9wr (CPU DoS when compiling patterns). `npm audit` reports 0 vulnerabilities;
+- [x] Build: The CommonJS and UMD bundles were rebuilt with Vite 8.4.6. The source and its behaviour are unchanged;
+
+
+
 ### 3.2.2 ( 2026-10-31)
 - [x] Fix: Timed tasks remain alive until their promise settles, and list timeouts now deliver the same results array through `promise` and `onComplete`. Re-arming a timeout replaces the previous timer;
 - [x] Compatibility: Removed the runtime dependency on `WeakRef`; document the required runtime APIs;
